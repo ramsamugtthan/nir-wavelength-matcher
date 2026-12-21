@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nir-wavelength-matcher"
+version = "1.0.0"
+description = "Match near-infrared (NIR) absorption peaks (nm) against reference resin signatures."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.scripts]
+nir-wavelength-matcher = "nir_matcher:main"
